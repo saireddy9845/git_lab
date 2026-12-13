@@ -1,1 +1,5 @@
+<<<<<<< Updated upstream
 change uu
+=======
+some in-progress work
+>>>>>>> Stashed changes
